@@ -1,0 +1,267 @@
+
+/*----------- ESTILOS COMPARTIDOS -----------*/
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+/*----------- VARIABLES -----------*/
+
+:root {
+  --rosa: #eb60a1;
+  --rosa-boton: #c93f82;
+  --rosa-claro: #fdf1f7;
+  --ciruela: #3b2a35;
+  --ciruela-oscuro: #2a1d26;
+  --azul-suave: #cbe3fd;
+  --salvia: #c9ccb7;
+}
+
+/*----------- CONFIGURACIÓN GENERAL -----------*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+span {
+  color: var(--rosa);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 1rem;
+}
+
+/*----------- TIPOGRAFÍA -----------*/
+
+h1 {
+  font-size: 65px;
+  font-weight: 800;
+  color: white;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: 50px;
+  line-height: 1;
+}
+
+.seccion {
+  font-size: 18px;
+  color: var(--rosa-boton);
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.titulo-card {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.parrafo-card {
+  font-size: 16px;
+  color: rgb(33, 33, 33);
+}
+
+/*----------- MENÚ DE NAVEGACIÓN -----------*/
+
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--ciruela);
+  z-index: 1000;
+}
+
+.menu-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 0 1rem;
+}
+
+.nav-logo img {
+  max-width: 120px;
+}
+
+.navegacion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links li a {
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+}
+.open-bottom img,
+.close-bottom img {
+  display: none;
+  cursor: pointer;
+}
+
+.open-bottom img {
+  max-width: 30px;
+}
+
+.close-bottom img {
+  max-width: 25px;
+}
+
+#menu-active,
+#overlay {
+  display: none;
+}
+.btn-menu {
+  font-size: 18px;
+}
+
+.icono-btn {
+  max-width: 25px;
+}
+/*----------- ENCABEZADO DE PÁGINA -----------*/
+
+#page-header {
+  background: linear-gradient(
+    rgba(59, 42, 53, 0.72),
+    rgba(59, 42, 53, 0.72)
+  ), url(../images/banner_principal.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 80px;
+}
+
+.links-header {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.links-header a {
+  color: white;
+}
+
+/*----------- REDES SOCIALES -----------*/
+
+.social-icono {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icono img {
+  max-width: 30px;
+}
+/*----------- PIE DE PÁGINA -----------*/
+
+.footer-content {
+  display: flex;
+  gap: 60px;
+}
+
+.footer-logo {
+  width: 200px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.footer-colum {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.primary {
+  flex: 3;
+  gap: 28px;
+}
+
+.titulo-footer {
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+}
+
+.parrafo-footer {
+  font-size: 16px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links li,
+.footer-links li a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-size: 16px;
+}
+
+.footer-links li a {
+  cursor: pointer;
+}
+
+.footer-links .icono-btn {
+  max-width: 20px;
+}
+
+/*----------- IMÁGENES DE CROCHET -----------*/
+
+.img-crochet {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin: 8px 0;
+}
+
+.img-panel {
+  height: 200px;
+  border-radius: 20px 20px 0 0;
+  margin: 0;
+}
+
+/*----------- SIN EFECTOS (toda la página) -----------*/
+
+*,
+*::before,
+*::after {
+  transition: none !important;
+  animation: none !important;
+}

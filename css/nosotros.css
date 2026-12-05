@@ -1,0 +1,413 @@
+
+/*----------- NOSOTROS -----------*/
+
+.titulo {
+  font-size: 50px;
+  line-height: 1;
+}
+
+.parrafo {
+  font-size: 16px;
+}
+
+h1 span {
+  color: var(--rosa);
+}
+
+/*----------- ENCABEZADO -----------*/
+
+#page-header {
+  background: linear-gradient(rgba(59, 42, 53, 0.72), rgba(59, 42, 53, 0.72)), url(../images/banner_principal.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 80px;
+}
+
+.links-header {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.links-header a {
+  color: white;
+}
+
+/*----------- BOTONES -----------*/
+
+.btn {
+  background-color: var(--rosa-boton);
+  padding: 12px 18px;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+}
+.btn-menu {
+  font-size: 18px;
+}
+
+/*----------- NOSOTROS -----------*/
+
+.nosotros-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+}
+
+.nosotros-texto {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nosotros-texto .parrafo {
+  margin-top: 12px;
+}
+
+.imagenes {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.imagen-grande {
+  flex: 1;
+  background-color: #ccc;
+  border-radius: 20px;
+  height: 580px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.imagen-grande img,
+.imagen-pequeña img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.imagen-contenido {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 16px;
+}
+
+.imagen-pequeña {
+  flex: 1;
+  border-radius: 20px;
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+}
+
+.cuadro-cifra {
+  flex: 1;
+  background-color: var(--rosa);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.nosotros-list {
+  margin-top: 16px;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.nosotros-list li {
+  font-size: 16px;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.nosotros-list li img {
+  max-width: 20px;
+  margin-top: 2px;
+}
+
+/*----------- CIFRAS -----------*/
+
+.cifras {
+  background-color: var(--rosa);
+}
+
+.cifras-content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 50px;
+  justify-content: center;
+  align-items: center;
+}
+
+.cifra {
+  border-left: 2px solid white;
+  padding-left: 12px;
+}
+
+.cifra-text {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1;
+  color: white;
+}
+
+.cifra-parrafo {
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+}
+
+/*----------- MISIÓN Y VISIÓN -----------*/
+
+.mision-vision {
+  background: linear-gradient(rgba(59, 42, 53, 0.72), rgba(59, 42, 53, 0.72)), url(../images/banner_crochet.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.mv-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+}
+
+.mv-card {
+  background: rgba(255, 255, 255, 0.044);
+  padding: 30px;
+  border-radius: 15px;
+  border: 1px solid white;
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.mv-card img {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+/*----------- POR QUÉ ELEGIRNOS -----------*/
+
+.porque-elegirnos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+}
+
+.porque-content {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 8px;
+  max-width: 750px;
+}
+
+.porque-card {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.beneficio-item {
+  border: 1px solid #e6d5de;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 30px;
+  border-radius: 20px;
+  gap: 10px;
+}
+.circulo-porque {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  background-color: var(--rosa);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+.circulo-porque img {
+  max-width: 40px;
+}
+
+/*----------- FOOTER -----------*/
+
+footer {
+  background: var(--ciruela-oscuro);
+  color: #ffffff;
+}
+
+/*-------------- RESPONSIVE -----------------*/
+
+@media (max-width: 900px) {
+
+  /*-------------- GENERAL -----------------*/
+
+  h1 {
+    font-size: 65px;
+    font-weight: 800;
+    color: white;
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+
+  .titulo {
+    font-size: 50px;
+  }
+
+  .subtitulo {
+    font-size: 16px;
+  }
+
+  .parrafo,
+  .parrafo-card {
+    font-size: 15px;
+  }
+
+  .titulo-card {
+    font-size: 18px;
+  }
+
+  /*-------------- BOTONES -----------------*/
+
+  .btn {
+    font-size: 15px;
+  }
+
+  .icono-btn {
+    max-width: 20px;
+  }
+
+  /*-------------- MENÚ -----------------*/
+
+  .open-bottom img,
+  .close-bottom img {
+    display: flex;
+  }
+
+  .open-bottom {
+    margin-left: auto;
+  }
+
+  .close-bottom {
+    margin: 20px 30px;
+  }
+
+  .navegacion {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    background: var(--rosa-boton);
+    width: 300px;
+    height: auto;
+    min-height: 100%;
+    z-index: 1100;
+  }
+
+  #menu-active:checked ~ .navegacion {
+    right: 0;
+  }
+
+  #menu-active:checked ~ #overlay {
+    display: block;
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+  }
+
+  .nav-links {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .nav-links li {
+    width: 100%;
+    border-bottom: 1px solid white;
+  }
+
+  .nav-links li a {
+    display: block;
+    margin: 15px 30px;
+    font-size: 16px;
+    color: white;
+    text-align: left;
+  }
+  .btn-menu {
+    display: block;
+    padding: 15px 30px;
+    font-size: 16px;
+    color: white;
+    text-align: left;
+    width: 100%;
+    border-radius: 0;
+    border-bottom: 1px solid white;
+  }
+
+  /*-------------- NOSOTROS -----------------*/
+
+  .nosotros-content {
+    flex-direction: column;
+  }
+
+  .imagen-grande {
+    height: 430px;
+  }
+
+  .nosotros-list {
+    grid-template-columns: 1fr;
+  }
+
+  /*-------------- CIFRAS -----------------*/
+
+  .cifras-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: flex-start;
+  }
+
+  /*-------------- BENEFICIOS -----------------*/
+
+  .porque-card {
+    grid-template-columns: 1fr;
+  }
+
+  /*-------------- FOOTER -----------------*/
+
+  .footer-content {
+    flex-direction: column;
+    gap: 32px;
+  }
+}

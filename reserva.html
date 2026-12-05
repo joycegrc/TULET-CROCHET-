@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agendar cita | TULET</title>
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/reserva.css">
+  <link rel="icon" type="image/svg+xml" href="images/logo-tulet.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<header id="page-header">
+
+    <div class="menu">
+
+        <div class="menu-content container">
+
+            <div class="nav-logo">
+                <a href="index.html" aria-label="Ir al inicio">
+                    <img src="images/logo-tulet.svg" alt="Logo TULET">
+                </a>
+            </div>
+
+            <input type="checkbox" id="menu-active">
+
+            <label for="menu-active" class="open-bottom">
+                <img src="images/icons/menu.svg" alt="Abrir menú">
+            </label>
+
+            <label id="overlay" for="menu-active"></label>
+
+            <nav class="navegacion">
+
+                <label for="menu-active" class="close-bottom" aria-label="Cerrar menú">
+                    <img src="images/icons/close.svg" alt="Cerrar menú">
+                </label>
+
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+
+                <a href="reserva.html" class="btn btn-menu">Agendar cita</a>
+
+            </nav>
+
+        </div>
+
+    </div>
+
+    <div class="page-content container">
+
+        <h1 class="titulo-pagina">Agenda tu <span>Cita</span></h1>
+
+        <nav class="links-header">
+
+            <a href="index.html">Inicio </a><span class="simbolo">// Agendar cita</span>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<main class="formulario container">
+    <form data-local-form action="" method="POST">
+        <div class="form-grupo">
+            <div class="form-colum">
+                <label for="nombre-apellidos">Nombre completo *</label>
+                <input type="text" name="nombre-apellidos" id="nombre-apellidos" placeholder="Ej. Ana Torres" required>
+            </div>
+            <div class="form-colum">
+                <label for="telefono">WhatsApp *</label>
+                <input type="tel" name="telefono" id="telefono" placeholder="Ingrese su número de teléfono" required>
+            </div>
+        </div>
+        <div class="form-grupo">
+            <div class="form-colum">
+                <label for="servicio">Servicio que necesitas *</label>
+                <select id="servicio" name="servicio" required>
+                    <option value="">-- Elige un servicio --</option>
+                    <option value="Amigurumis personalizados">Amigurumis personalizados</option>
+                    <option value="Flores tejidas">Flores tejidas</option>
+                    <option value="Llaveros tejidos">Llaveros tejidos</option>
+                    <option value="Monederos y portaobjetos">Monederos y portaobjetos</option>
+                    <option value="Adornos navideños">Adornos navideños</option>
+                    <option value="Separadores de libros tejidos">Separadores de libros tejidos</option>
+                </select>
+            </div>
+            <div class="form-colum">
+                <label for="tipo-pieza">Idea o personaje (opcional)</label>
+                <input type="text" name="tipo-pieza" id="tipo-pieza" placeholder="Ej. Gatito gris, ramo de girasoles, llavero de fresa">
+            </div>
+        </div>
+        <div class="form-grupo">
+            <div class="form-colum">
+                <label for="fecha">Fecha de la cita *</label>
+                <input type="date" name="fecha" id="fecha" required>
+            </div>
+            <div class="form-colum">
+                <label for="hora">Hora preferida *</label>
+                <input type="time" name="hora" id="hora" required>
+            </div>
+        </div>
+        <div class="form-colum">
+            <label for="mensaje">Cuéntanos tu idea, medidas y colores</label>
+            <textarea name="mensaje" id="mensaje" placeholder="Escribe aquí..." rows="5"></textarea>
+        </div>
+        <div class="btn-formulario">
+            <button type="submit" class="btn btn-submit">Agendar cita</button>
+            <button type="reset" class="btn btn-reset">Restablecer</button>
+        </div>
+    </form>
+    <div class="form-contenido">
+        <img loading="lazy" class="img-crochet img-panel" src="images/nosotros_index.jpg" alt="Manos tejiendo con crochet">
+        <div class="info-content">
+            <div class="form-text">
+                <h3 class="titulo-card">Dónde estamos</h3>
+                <p class="parrafo-card">Pisco, Ica, Perú<br>Atención con cita previa</p>
+            </div>
+            <div class="form-text">
+                <h3 class="titulo-card">Contacto</h3>
+                <p class="parrafo-card">WhatsApp: +51 900 000 000<br>Correo: hola@tulet.com</p>
+            </div>
+            <div class="form-text">
+                <h3 class="titulo-card">Horario de atención</h3>
+                <p class="parrafo-card">Lunes - Sábado: 10:00 - 19:00<br>Domingo: previa coordinación</p>
+            </div>
+            <div class="form-text">
+                <h3 class="titulo-card">Síguenos</h3>
+                <ul class="social-icono">
+                    <li><a href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="images/icons/facebook.svg" alt=""></a></li>
+                    <li><a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="images/icons/instagram.svg" alt=""></a></li>
+                    <li><a href="https://x.com/" aria-label="X" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="images/icons/x.svg" alt=""></a></li>
+                    <li><a href="https://www.youtube.com/" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="images/icons/youtube.svg" alt=""></a></li>
+                    <li><a href="https://www.tiktok.com/" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="images/icons/tiktok.svg" alt=""></a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="footer-content container">
+        <div class="footer-colum primary">
+            <a href="index.html" aria-label="Ir al inicio"><img loading="lazy" src="images/logo-tulet.svg" class="footer-logo" alt="Logotipo TULET"></a>
+            <p class="parrafo-footer">TULET celebra el arte del crochet con servicios hechos a mano: amigurumis, flores, llaveros, monederos, adornos navideños y separadores de libros. Agenda tu cita y tejamos tu idea.</p>
+            <ul class="social-icono">
+                <li><a href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="images/icons/facebook.svg" alt=""></a></li>
+                <li><a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="images/icons/instagram.svg" alt=""></a></li>
+                <li><a href="https://x.com/" aria-label="X" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="images/icons/x.svg" alt=""></a></li>
+                <li><a href="https://www.youtube.com/" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="images/icons/youtube.svg" alt=""></a></li>
+                <li><a href="https://www.tiktok.com/" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="images/icons/tiktok.svg" alt=""></a></li>
+            </ul>
+        </div>
+        <div class="footer-colum">
+            <h4 class="titulo-footer">Navegación</h4>
+            <ul class="footer-links">
+                <li><a href="index.html"><img loading="lazy" src="images/icons/arrow.svg" class="icono-btn" alt="">Inicio</a></li>
+                <li><a href="servicios.html"><img loading="lazy" src="images/icons/arrow.svg" class="icono-btn" alt="">Servicios</a></li>
+                <li><a href="nosotros.html"><img loading="lazy" src="images/icons/arrow.svg" class="icono-btn" alt="">Nosotros</a></li>
+                <li><a href="galeria.html"><img loading="lazy" src="images/icons/arrow.svg" class="icono-btn" alt="">Galería</a></li>
+                <li><a href="contacto.html"><img loading="lazy" src="images/icons/arrow.svg" class="icono-btn" alt="">Contacto</a></li>
+                <li><a href="reserva.html"><img loading="lazy" src="images/icons/arrow.svg" class="icono-btn" alt="">Agendar cita</a></li>
+            </ul>
+        </div>
+        <div class="footer-colum">
+            <h4 class="titulo-footer">Servicios</h4>
+            <ul class="footer-links">
+                <li><a href="servicio-1.html"><img loading="lazy" src="images/icons/arrow.svg" class="icono-btn" alt="">Amigurumis personalizados</a></li>
+                <li><a href="servicio-2.html"><img loading="lazy" src="images/icons/arrow.svg" class="icono-btn" alt="">Flores tejidas</a></li>
+                <li><a href="servicio-3.html"><img loading="lazy" src="images/icons/arrow.svg" class="icono-btn" alt="">Llaveros tejidos</a></li>
+                <li><a href="servicio-4.html"><img loading="lazy" src="images/icons/arrow.svg" class="icono-btn" alt="">Monederos y portaobjetos</a></li>
+                <li><a href="servicio-5.html"><img loading="lazy" src="images/icons/arrow.svg" class="icono-btn" alt="">Adornos navideños</a></li>
+                <li><a href="servicio-6.html"><img loading="lazy" src="images/icons/arrow.svg" class="icono-btn" alt="">Separadores de libros tejidos</a></li>
+            </ul>
+        </div>
+        <div class="footer-colum">
+            <h4 class="titulo-footer">Contacto</h4>
+            <ul class="footer-links">
+                <li><img loading="lazy" src="images/icons/phone.svg" class="icono-btn" alt="">+51 900 000 000</li>
+                <li><img loading="lazy" src="images/icons/mail.svg" class="icono-btn" alt="">hola@tulet.com</li>
+                <li><img loading="lazy" src="images/icons/pin.svg" class="icono-btn" alt="">Pisco, Ica, Perú<br>Atención con cita previa</li>
+                <li><img loading="lazy" src="images/icons/clock.svg" class="icono-btn" alt="">Lunes - Sábado: 10:00 - 19:00<br>Domingo: previa coordinación</li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
